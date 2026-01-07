@@ -131,11 +131,12 @@ window.addEventListener('scroll', highlightNavLink);
 // ==================== TYPING ANIMATION ====================
 const typingText = document.getElementById('typingText');
 const texts = [
-    'Web Developer',
-    'CSE Student',
-    'Competitive Programmer',
+    'Frontend Developer',
     'Problem Solver',
-    'Tech Enthusiast'
+    'CSE Student @ DIU',
+    'Competitive Programmer',
+    'Full-Stack Learner',
+    'Clean Code Advocate'
 ];
 let textIndex = 0;
 let charIndex = 0;
